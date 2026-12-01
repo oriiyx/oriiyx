@@ -21,14 +21,8 @@ I'm Peter, a software engineer with 8 years of experience building complex web a
 - [Implementing log rotate in Go](https://dev.to/oriiyx/implementing-log-rotate-in-go-2abo)
 <!-- DEV-POST-LIST:END -->
 
-### 💪 About Me
-
-- Drawn to the handmade philosophy (Muratori, Acton) — I'd rather understand the machine than abstract it away
-- Tinker with game dev in C on the side, mostly as an excuse to get closer to the OS and low-level systems
-
 ### 📫 Connect With Me
 
 - Portfolio: [peter-paravinja.me](https://peter-paravinja.me/)
-- Blog: [dev.to/oriiyx](https://dev.to/oriiyx)
 - LinkedIn: [Peter Paravinja](https://www.linkedin.com/in/peter-paravinja/)
 - Feel free to reach out via LinkedIn or DM me here on GitHub!
