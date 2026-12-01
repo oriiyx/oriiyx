@@ -4,7 +4,7 @@
 
 ## Hi there 👋
 
-I'm Peter, a software engineer with 8 years of experience building complex web applications and some mobile development.
+I'm Peter, currently working in NGEN.
 
 ### 💻 Tech Stack
 
